@@ -1,0 +1,86 @@
+body{
+     /* background-color:  hsl(193, 95%, 60%); */
+     background-color: hsl(215, 13%, 20%); 
+  
+}
+
+.form-container{
+width: 300px;
+  margin: 250px auto;
+  padding:  50px;
+  padding-bottom: 100px;
+    filter: drop-shadow(0 0 2em #646cffaa);
+      filter: drop-shadow(0 0 2em #61dafbaa);
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  background-color:  hsl(0, 0%, 14%); 
+  
+  
+}
+
+h1{
+font-size: 2.5rem;
+  margin-top: 5px;   /* Moves it up toward the top */
+  margin-bottom: 25px; /* Adds space below it */
+  color: #FFFFFF;
+    
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+
+    
+}
+
+.input-container input{
+    
+    width: 100%;  
+    height: 40px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+}
+
+button{
+    margin-top: 20px;
+    width: 200px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    background-color:  hsl(193, 95%, 60%);
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button:hover{
+     background-color:  hsl(193, 95%, 70%);
+}
+
+.logo {
+  height: 4em;
+  padding: 0.5em;
+  margin-top: 20px;
+  margin-bottom: 0;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.logo.react {
+  animation: logo-spin infinite 10s linear;
+}

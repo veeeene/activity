@@ -1,0 +1,41 @@
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+h2{
+  font-size: 2rem;
+}
+/* Modal content */
+.modal-content {
+  background: hsl(0, 0%, 100%);
+  padding: 20px 30px;
+  border-radius: 8px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.modal-content button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  background-color:  hsl(193, 95%, 60%);
+  color: hsl(0, 0%, 0%);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+button:hover{
+     background-color:  hsl(193, 95%, 70%);
+}
